@@ -30,6 +30,13 @@
   </url>
 
   <url>
+    <loc>https://tropiks.lv/produkti/TB419</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
     <loc>https://tropiks.lv/produkti/TB418</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -136,13 +143,6 @@
 
   <url>
     <loc>https://tropiks.lv/produkti/TB99</loc>
-    <lastmod>2026-11-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://tropiks.lv/produkti/TB97</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -296,6 +296,13 @@
   </url>
 
   <url>
+    <loc>https://tropiks.lv/produkti/TF25</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
     <loc>https://tropiks.lv/produkti/TF16</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -354,6 +361,13 @@
   <url>
     <loc>https://tropiks.lv/produkti/TR9901</loc>
     <lastmod>2026-11-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://tropiks.lv/produkti/TR05</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
